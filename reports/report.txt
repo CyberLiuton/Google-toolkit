@@ -1,0 +1,26 @@
+Scan Report for http://example.com
+========================================
+Type: Missing Security Header
+URL: http://example.com
+Message: Missing security header: Content-Security-Policy. Recommended value: default-src 'self'
+----------------------------------------
+Type: Missing Security Header
+URL: http://example.com
+Message: Missing security header: Strict-Transport-Security. Recommended value: max-age=31536000; includeSubDomains
+----------------------------------------
+Type: Missing Security Header
+URL: http://example.com
+Message: Missing security header: X-Content-Type-Options. Recommended value: nosniff
+----------------------------------------
+Type: Missing Security Header
+URL: http://example.com
+Message: Missing security header: X-Frame-Options. Recommended value: SAMEORIGIN
+----------------------------------------
+Type: Missing Security Header
+URL: http://example.com
+Message: Missing security header: Referrer-Policy. Recommended value: no-referrer
+----------------------------------------
+Type: Missing Security Header
+URL: http://example.com
+Message: Missing security header: Permissions-Policy. Recommended value: camera=(), microphone=()
+----------------------------------------
